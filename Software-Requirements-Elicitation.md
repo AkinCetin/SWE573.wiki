@@ -25,3 +25,36 @@
 
 1.11. 
 
+
+### **Questions**
+
+1. Search func to search for documents but we added some new func. why do we need to add new features?
+If I have a query which is very specific to concept, it is not very useful. We are interested in left amygdala f.i. rather that amygdala itself. 
+
+2.
+extracting sci doc is important
+
+at least 40k doc should be there 
+
+from pudmed, the keywords can be taken from there. It will comes with the API.
+
+pubmedden çektiklerimizin Wikidata uri ı olur ve bunlar aynı url'a bağlıysa onları classify edebiliriz. bank örneği gibi bankanı uri i ile oturağın uri i farklı wikidatada. 
+
+left amygdala is a subclass of something and if I can use it on Wikidata I can understand what is in the document and what it really is. basically you know left amygdala is amygdala so that I can also search amygdala as well.
+
+I want to search something that 
+
+sing up şeklinde olacak fakat sign up süreci kontrol edilecek ki herkes tagleyemesin. kötü tagleme kısmında admin alert edilerek aksiyon alınabilir.
+
+user diyecek ki bu makale wikidatadaki bu uri ile eşleşiyor. ve bu şekilde tagleyecek.
+
+this is a research community. I might want to follow someone and you want to see that person's activity such as person a did this to this article etc.
+
+this is not a keyword query it is a semantic query
+
+create mockups with realistic data next week
+
+
+
+
+
