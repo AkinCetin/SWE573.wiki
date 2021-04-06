@@ -2,4 +2,4 @@
 
 In this part of my repository, I will be posting about my researches regarding to the course.
 
-* {Time Tracking](https://github.com/AkinCetin/SWE573)
+* [Time Tracking](https://github.com/AkinCetin/SWE573/wiki/Time-Tracking)
