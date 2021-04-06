@@ -21,3 +21,7 @@
 
 1.9. The system shall support the W3C Activity Stream to inform users of new activity.
 
+1.10. As a user, I want to see related research documents for my searches.
+
+1.11. 
+
