@@ -15,3 +15,4 @@ The proof of concept will work on a large set of documents (title, abstract, aut
 [2] National Center for Biotechnology Information, U.S. National Library of Medicine. Entrez programming utilities help [internet].
 
 [3] J. Snell and E. Prodromou. Activity streams 2.0. W3C recommendation, W3C, May 2017. https://www.w3.org/TR/2017/REC-activitystreams-core-20170523/.
+
