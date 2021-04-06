@@ -1,6 +1,11 @@
 ## **Time Tracking Assignment**
 
-Week 3 
+**Week 2**
+
+Creating a new repo with fell features such as labels issues and kanban table = 1 hour
+Reviewing documents = 30 mins
+
+**Week 3 **
 
 Researches for project: 2 hr
 Repository preparation: 1 hr
