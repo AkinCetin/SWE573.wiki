@@ -11,3 +11,9 @@ Reviewing documents = 30 mins.
 Researches for project: 2 hr.
 
 Repository preparation: 1 hr.
+
+**Week 3**
+
+Researches for the project: 5 hr.
+
+Requirements: 30 mins.
