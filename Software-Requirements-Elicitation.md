@@ -23,7 +23,17 @@
 
 1.10. As a user, I want to see related research documents for my searches.
 
-1.11. 
+1.11. The system shall use PubMed database for the articles.
+
+1.12. The system shall include 40k to 60k articles.
+
+1.13. The system shall be accessible only to the registered users.
+
+1.14. The users, shall submit an application in order to register to the system.
+
+1.15. The system admins shall review the submitted applications verify the applicants.
+
+
 
 
 ### **Questions**
