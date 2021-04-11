@@ -12,7 +12,7 @@ Researches for project: 2 hr.
 
 Repository preparation: 1 hr.
 
-**Week 3**
+**Week 4**
 
 Researches for the project: 5 hr.
 
