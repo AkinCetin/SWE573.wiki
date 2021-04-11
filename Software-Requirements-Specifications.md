@@ -13,7 +13,7 @@
 2. After login process is completed, the user will be able to go to settings tab located lower left side on the page.
 3. The user will be able to change their password from settings 
 
-## **Scenario 3 **
+## **Scenario 3**
 
 1. A user will login to the system.
 2. After login process is completed, the user will be able to search for an article using the search tab.
