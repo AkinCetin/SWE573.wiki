@@ -52,9 +52,6 @@ pubmedden çektiklerimizin Wikidata uri ı olur ve bunlar aynı url'a bağlıysa
 
 left amygdala is a subclass of something and if I can use it on Wikidata I can understand what is in the document and what it really is. basically you know left amygdala is amygdala so that I can also search amygdala as well.
 
-I want to search something that 
-
-sing up şeklinde olacak fakat sign up süreci kontrol edilecek ki herkes tagleyemesin. kötü tagleme kısmında admin alert edilerek aksiyon alınabilir.
 
 user diyecek ki bu makale wikidatadaki bu uri ile eşleşiyor. ve bu şekilde tagleyecek.
 
@@ -62,10 +59,9 @@ this is a research community. I might want to follow someone and you want to see
 
 this is not a keyword query it is a semantic query
 
-create mockups with realistic data next week
 
 
-glossary eklenmeli
+glossary eklenmeli reqs düzenlenmeli mockups eklenmeli 
 
 
 
