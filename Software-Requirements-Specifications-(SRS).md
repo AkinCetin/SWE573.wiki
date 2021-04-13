@@ -4,6 +4,7 @@
 
 ### **Persona**
 
+Amy is a famous doctor who has been working on lung cancer and she wants to find new documents to cite for her latest on going article.
 
 1. The user will register to the system 
 2. After the registration process is completed, the user will login to the system.
