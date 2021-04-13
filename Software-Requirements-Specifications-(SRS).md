@@ -7,6 +7,7 @@
 3. After the login process is completed, the user will be able to search for an article using the search tab.
 4. The results will be displayed regarding to the user's search criteria.
 5. If system fails to find any related documents about the topic, a notification will be displayed about the possible reasons.
+6. The scenario will be considered successful, if the user is informed about the status of their search. 
 
 ## **Scenario 2**
 
@@ -22,3 +23,4 @@
 2. After login process is completed, the user will be able to search for an article using the search tab.
 3. After the search process is completed, the user will be able to tag the articles with Wikidata URIs using the tag tab located
 upper left side of the article.
+4. The scenario will be considered successful, if the user can tag the article.
