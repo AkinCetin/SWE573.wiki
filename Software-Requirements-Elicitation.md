@@ -62,7 +62,7 @@ this is not a keyword query it is a semantic query
 
 glossary eklenmeli reqs düzenlenmeli mockups eklenmeli.
 
-uml diagramları çıkartılmalı haftaya kadar.
+uml diagramları çıkartılmalı haftaya kadar. use case, class, sequence.
 
 
 
