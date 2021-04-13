@@ -60,8 +60,9 @@ this is a research community. I might want to follow someone and you want to see
 this is not a keyword query it is a semantic query
 
 
+glossary eklenmeli reqs düzenlenmeli mockups eklenmeli.
 
-glossary eklenmeli reqs düzenlenmeli mockups eklenmeli 
+uml diagramları çıkartılmalı haftaya kadar.
 
 
 
