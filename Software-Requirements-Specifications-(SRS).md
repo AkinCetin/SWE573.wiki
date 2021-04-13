@@ -2,6 +2,9 @@
 
 ## **Scenario 1** 
 
+### **Persona**
+
+
 1. The user will register to the system 
 2. After the registration process is completed, the user will login to the system.
 3. After the login process is completed, the user will be able to search for an article using the search tab.
