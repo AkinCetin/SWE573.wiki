@@ -65,6 +65,8 @@ this is not a keyword query it is a semantic query
 create mockups with realistic data next week
 
 
+glossary eklenmeli
+
 
 
 
