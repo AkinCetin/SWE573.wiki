@@ -17,3 +17,11 @@ Repository preparation: 1 hr.
 Researches for the project: 5 hr.
 
 Requirements: 30 mins.
+
+**Week 5**
+
+Researches for the project: 4 hr.
+
+Mock-up Screens: 2 hr.
+
+Requirement and Scenario related topics: 1hr.
