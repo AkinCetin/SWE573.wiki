@@ -27,40 +27,23 @@
 
 1.12. The system shall include 40k to 60k articles.
 
-1.13. The system shall be accessible only to the registered users.
+1.13. The users, shall submit an application in order to register to the system.
 
-1.14. The users, shall submit an application in order to register to the system.
-
-1.15. The system admins shall review the submitted applications verify the applicants.
+1.14. The system admins shall review the submitted applications verify the applicants.
 
 
+### **Non-Functional Requirements**
 
+2.1. The system shall be accessible only to the registered users.
 
-### **Questions**
+2.2. The system shall have at least 75 percent maintainability within 24 hours.
 
-1. Search func to search for documents but we added some new func. why do we need to add new features?
-If I have a query which is very specific to concept, it is not very useful. We are interested in left amygdala f.i. rather that amygdala itself. 
+2.3. The system shall be available at least 98 percent of the time during a month.
 
-2.
-extracting sci doc is important
+2.4. The system shall have at least 85 percent reliability for a month.
 
-at least 40k doc should be there 
+2.5. 
 
-from pudmed, the keywords can be taken from there. It will comes with the API.
-
-pubmedden çektiklerimizin Wikidata uri ı olur ve bunlar aynı url'a bağlıysa onları classify edebiliriz. bank örneği gibi bankanı uri i ile oturağın uri i farklı wikidatada. 
-
-left amygdala is a subclass of something and if I can use it on Wikidata I can understand what is in the document and what it really is. basically you know left amygdala is amygdala so that I can also search amygdala as well.
-
-
-user diyecek ki bu makale wikidatadaki bu uri ile eşleşiyor. ve bu şekilde tagleyecek.
-
-this is a research community. I might want to follow someone and you want to see that person's activity such as person a did this to this article etc.
-
-this is not a keyword query it is a semantic query
-
-
-glossary eklenmeli reqs düzenlenmeli mockups eklenmeli.
 
 uml diagramları çıkartılmalı haftaya kadar. use case, class, sequence.
 
