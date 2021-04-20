@@ -4,7 +4,7 @@
 
 Creating a new repo with fell features such as labels issues and kanban table = 1 hour.
 
-Reviewing documents = 30 mins.
+Reviewing documents: 30 mins.
 
 **Week 3**
 
