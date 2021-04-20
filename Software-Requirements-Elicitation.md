@@ -11,25 +11,19 @@
 
 1.4. As a user, I want to be able to filter my search using domain specific concepts such as anatomy, disease, patients.
 
-1.5. The system shall use PubMed for articles.
+1.5. As a user, I want to search using multiple words.
 
-1.6. As a user, I want to search using multiple words.
+1.6. As a user, I want to be able to search a scientific document with queries
 
-1.7. As a user, I want to be able to search a scientific document with queries
+1.7. As a user, I want to see related research documents for my searches.
 
-1.8. The system shall support The Entrez utilities for retrieving article information.
+1.8. The users, shall submit an application in order to register to the system.
 
-1.9. The system shall support the W3C Activity Stream to inform users of new activity.
+1.9. As a system admin, I want to review the submitted applications verify the applicants.
 
-1.10. As a user, I want to see related research documents for my searches.
+1.10. As a system admin, I want to change the tags if the articles' are tagged incorrectly.
 
-1.11. The system shall use PubMed database for the articles.
-
-1.12. The system shall include 40k to 60k articles.
-
-1.13. The users, shall submit an application in order to register to the system.
-
-1.14. The system admins shall review the submitted applications verify the applicants.
+1.11. As a user, I want to report an incorrect tag.
 
 
 ### **Non-Functional Requirements**
@@ -42,7 +36,17 @@
 
 2.4. The system shall have at least 85 percent reliability for a month.
 
-2.5. 
+2.5. The system shall display the research results within 2 seconds.
+
+2.6. The system shall include 40k to 60k articles.
+
+2.7. The system shall support The Entrez utilities for retrieving article information.
+
+2.8. The system shall support the W3C Activity Stream to inform users of new activity.
+
+2.9. The system shall use PubMed for articles.
+
+
 
 
 uml diagramları çıkartılmalı haftaya kadar. use case, class, sequence.
