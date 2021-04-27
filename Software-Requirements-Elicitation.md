@@ -51,6 +51,7 @@
 
 uml diagramları çıkartılmalı haftaya kadar. use case, class, sequence.
 
+aws öğrenci hesabı ya da azure hesabı gerekli
 
 
 
