@@ -25,3 +25,11 @@ Researches for the project: 4 hr.
 Mock-up Screens: 2 hr.
 
 Requirement and Scenario related topics: 1hr.
+
+**Week 6**
+
+Researches for the project: 3 hr.
+
+Project Planning: 30 mins
+
+Use case, Sequence, Class Diagrams: 30 mins
