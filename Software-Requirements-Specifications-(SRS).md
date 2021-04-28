@@ -34,7 +34,7 @@ He already used the page to search for articles about headaches and tagged them.
 
 ### **Persona**
 
-Emma is a researcher looking for articles constantly and discovers MedicalSearch and wants to contribute to the society.
+Emma is a researcher looking for articles constantly and discovers MediSearch and wants to contribute to the society.
 
 ### **Prerequisites**
 
@@ -43,4 +43,4 @@ She already finished the registration process and she has been using the system 
 1. She will login to the system.
 2. After login process is completed, Emma will see the latest updates from the people she is currently following on the main page.
 3. Emma will be able to see the list filtered by the update time from latest to oldest.
-4. The scenario will be considered as successful, if a list filtered by date is listed in the main page.
+4. The scenario will be considered as successful, if a list filtered by date is listed on main page.
