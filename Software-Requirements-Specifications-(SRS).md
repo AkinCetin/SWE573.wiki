@@ -6,6 +6,8 @@
 
 Amy is a famous doctor who has been working on headaches and she wants to find new documents to cite for her latest on going article.
 
+### **Scenario**
+
 1. Amy will register to the system 
 2. After the registration process is completed, Amy will login to the system.
 3. After the login process is completed, Amy will search for an article about headache using the search tab.
@@ -20,6 +22,8 @@ Amy is a famous doctor who has been working on headaches and she wants to find n
 Jackson is a bioengineering student who wants to do a research for his project. He discovers MedicalSearch and wants to give it a try.
 
 ### **Prerequisites**
+
+### **Scenario**
 
 Registration process is completed.
 He already used the page to search for articles about headaches and tagged them.
@@ -37,6 +41,8 @@ He already used the page to search for articles about headaches and tagged them.
 Emma is a researcher looking for articles constantly and discovers MediSearch and wants to contribute to the society.
 
 ### **Prerequisites**
+
+### **Scenario**
 
 She already finished the registration process and she has been using the system for almost a month.
 
