@@ -23,10 +23,10 @@ Jackson is a bioengineering student who wants to do a research for his project. 
 
 ### **Prerequisites**
 
-### **Scenario**
-
 Registration process is completed.
 He already used the page to search for articles about headaches and tagged them.
+
+### **Scenario**
 
 1. Jackson will login to the system.
 2. After login process is completed, he will use the sidebar to go the articles he recently tagged.
@@ -42,9 +42,9 @@ Emma is a researcher looking for articles constantly and discovers MediSearch an
 
 ### **Prerequisites**
 
-### **Scenario**
-
 She already finished the registration process and she has been using the system for almost a month.
+
+### **Scenario**
 
 1. She will login to the system.
 2. After login process is completed, Emma will see the latest updates from the people she is currently following on the main page.
