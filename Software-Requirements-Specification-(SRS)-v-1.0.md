@@ -50,6 +50,8 @@
 
 2.9. The system shall use PubMed for articles.
 
+2.10. The system shall use a web scraping technique to store articles in database.
+
 
 
 ## **Requirement Scenarios**
