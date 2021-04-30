@@ -13,7 +13,7 @@
 
 1.5. As a user, I want to search using multiple words.
 
-1.6. As a user, I want to be able to search a scientific document with queries
+1.6. As a user, I want to be able to search a scientific document using queries
 
 1.7. As a user, I want to see related research documents for my searches.
 
@@ -24,6 +24,10 @@
 1.10. As a system admin, I want to change the tags if the articles' are tagged incorrectly.
 
 1.11. As a user, I want to report an incorrect tag.
+
+1.12. As a user, I want to see the articles that I tagged.
+
+1.13. As a user, I want to see the last update dates if an article is tagged.
 
 
 ### **Non-Functional Requirements**
