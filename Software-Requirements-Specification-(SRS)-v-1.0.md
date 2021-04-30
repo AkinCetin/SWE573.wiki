@@ -2,7 +2,7 @@
 
 ## **Glossary**
 
-* [UML Diagrams](https://github.com/AkinCetin/SWE573/wiki/Glossary)
+* [Glossary](https://github.com/AkinCetin/SWE573/wiki/Glossary)
 
 
 ### **Functional Requirements**
