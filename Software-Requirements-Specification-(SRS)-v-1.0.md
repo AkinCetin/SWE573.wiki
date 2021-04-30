@@ -1,5 +1,9 @@
 ## **Software Requirements**
 
+## **Glossary**
+
+https://github.com/AkinCetin/SWE573/wiki/Glossary
+
 
 ### **Functional Requirements**
 
