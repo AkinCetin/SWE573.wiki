@@ -73,7 +73,6 @@ Registration process is completed
 
 ### **1. Login**
 <img width="458" alt="Login" src="https://user-images.githubusercontent.com/65657150/116692198-ac0ab880-a9c4-11eb-8f7f-2116f7f0ad22.png">
-
 ### **2.Search**
 <img width="1395" alt="Search" src="https://user-images.githubusercontent.com/65657150/116692224-b1680300-a9c4-11eb-96e6-88306ebb80e9.png">
 
@@ -85,19 +84,22 @@ Jackson is a bioengineering student who wants to do a research for his project. 
 
 ### **Prerequisites**
 
-Registration process is completed.
+Registration process is completed and he is logged on.
 He already used the page to search for articles about headaches and tagged them.
 
 ### **Scenario**
 
-1. Jackson will login to the system.
-2. After login process is completed, he will use the sidebar to go the articles he recently tagged.
-3. He will see the list of articles he tagged.
+1. He will use the sidebar to go the articles he recently tagged.
+2. He will see the list of articles he tagged.
 4. If there is no article tagged by Jackson, the screen will be empty.
-5. If Jackson confirms the list the scenario will be considered as complete.
+4. If Jackson confirms the list the scenario will be considered as complete.
 
 ### **Mockups**
 
+### **1. Main Page**
+<img width="1365" alt="Main Page" src="https://user-images.githubusercontent.com/65657150/116692205-add47c00-a9c4-11eb-8ad9-c0ce0463eeee.png">
+### **2. My Tags**
+<img width="1368" alt="My Tags" src="https://user-images.githubusercontent.com/65657150/116692216-af9e3f80-a9c4-11eb-8773-81f285d1d323.png">
 
 ## **Scenario 3**
 
@@ -108,16 +110,18 @@ Emma is a researcher looking for articles constantly and discovers MediSearch an
 ### **Prerequisites**
 
 She already finished the registration process and she has been using the system for almost a month.
+She is logged on.
 
 ### **Scenario**
 
-1. She will login to the system.
-2. After login process is completed, Emma will see the latest updates from the people she is currently following on the main page.
-3. Emma will be able to see the list filtered by the update time from latest to oldest.
-4. The scenario will be considered as successful, if a list filtered by date is listed on main page.
+1. Emma will see the latest updates from the people she is currently following on the main page.
+2. Emma will be able to see the list filtered by the update time from latest to oldest.
+3. The scenario will be considered as successful, if a list filtered by date is listed on main page.
 
 ### **Mockups**
 
+### **1. Main Page**
+<img width="1365" alt="Main Page" src="https://user-images.githubusercontent.com/65657150/116692205-add47c00-a9c4-11eb-8ad9-c0ce0463eeee.png">
 
 ## **Scenario 4**
 
@@ -138,4 +142,13 @@ She already finished the registration process and she logged on to the system.
 4. The scenario will be considered successful if she can finish the process without a problem.
 
 ### **Mockups**
+
+### **1. Main Page**
+<img width="1365" alt="Main Page" src="https://user-images.githubusercontent.com/65657150/116692205-add47c00-a9c4-11eb-8ad9-c0ce0463eeee.png">
+### **2. Article**
+<img width="1375" alt="Report" src="https://user-images.githubusercontent.com/65657150/116692217-b036d600-a9c4-11eb-9a6e-221f31c62812.png">
+### **3. Report**
+<img width="1364" alt="Report Cont" src="https://user-images.githubusercontent.com/65657150/116692221-b0cf6c80-a9c4-11eb-863d-2c2e69ce4687.png">
+
+
 
