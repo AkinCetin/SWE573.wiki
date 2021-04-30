@@ -33,3 +33,10 @@ Researches for the project: 3 hr.
 Project Planning: 30 mins
 
 Use case, Sequence, Class Diagrams: 30 mins
+
+**Week 7**
+
+Researches for the project: 3 hr.
+
+Use case, Sequence, Class Diagrams: 2 hr.
+
