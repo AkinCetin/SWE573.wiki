@@ -71,7 +71,7 @@ Registration process is completed
 
 ### **Mockups**
 
-
+<img width="458" alt="Login" src="https://user-images.githubusercontent.com/65657150/116692198-ac0ab880-a9c4-11eb-8f7f-2116f7f0ad22.png">
 
 ## **Scenario 2**
 
