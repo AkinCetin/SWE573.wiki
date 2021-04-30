@@ -98,7 +98,8 @@ He already used the page to search for articles about headaches and tagged them.
 
 ### **1. Main Page**
 <img width="1365" alt="Main Page" src="https://user-images.githubusercontent.com/65657150/116692205-add47c00-a9c4-11eb-8ad9-c0ce0463eeee.png">
-### **1. My Tags**
+
+### **2. Tags**
 <img width="1368" alt="My Tags" src="https://user-images.githubusercontent.com/65657150/116692216-af9e3f80-a9c4-11eb-8773-81f285d1d323.png">
 
 ## **Scenario 3**
