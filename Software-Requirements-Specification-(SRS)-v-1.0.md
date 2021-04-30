@@ -146,8 +146,10 @@ She already finished the registration process and she logged on to the system.
 
 ### **1. Main Page**
 <img width="1365" alt="Main Page" src="https://user-images.githubusercontent.com/65657150/116692205-add47c00-a9c4-11eb-8ad9-c0ce0463eeee.png">
+
 ### **2. Article**
 <img width="1375" alt="Report" src="https://user-images.githubusercontent.com/65657150/116692217-b036d600-a9c4-11eb-9a6e-221f31c62812.png">
+
 ### **3. Report**
 <img width="1364" alt="Report Cont" src="https://user-images.githubusercontent.com/65657150/116692221-b0cf6c80-a9c4-11eb-863d-2c2e69ce4687.png">
 
