@@ -7,6 +7,10 @@ In this part of my repository, I will be posting about my researches and updates
 * [Project Description](https://github.com/AkinCetin/SWE573/wiki/Project-Description)
 * [Software Requirements Elicitation](https://github.com/AkinCetin/SWE573/wiki/Software-Requirements-Elicitation)
 * [Software Requirements Specification](https://github.com/AkinCetin/SWE573/wiki/Software-Requirements-Specifications-(SRS))
+* [Project Plan](https://github.com/AkinCetin/SWE573/wiki/Project-Plan)
+
+
+
 
 
 
