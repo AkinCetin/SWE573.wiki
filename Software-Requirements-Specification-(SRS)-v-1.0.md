@@ -71,10 +71,10 @@ Registration process is completed
 
 ### **Mockups**
 
-1. Login
+### **1. Login**
 <img width="458" alt="Login" src="https://user-images.githubusercontent.com/65657150/116692198-ac0ab880-a9c4-11eb-8f7f-2116f7f0ad22.png">
 
-2.Search
+### **2.Search**
 <img width="1395" alt="Search" src="https://user-images.githubusercontent.com/65657150/116692224-b1680300-a9c4-11eb-96e6-88306ebb80e9.png">
 
 ## **Scenario 2**
