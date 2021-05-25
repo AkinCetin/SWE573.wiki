@@ -40,3 +40,18 @@ Researches for the project: 3 hr.
 
 Use case, Sequence, Class Diagrams: 2 hr.
 
+**Week 8**
+
+Implementation: 4 hr.
+
+
+**Week 9**
+
+Implementation: 3 hr.
+
+**Week 10**
+
+Implementation: 3.5 hr.
+
+
+
