@@ -53,5 +53,12 @@ Implementation: 3 hr.
 
 Implementation: 3.5 hr.
 
+**Week 11**
+
+Implementation: 3.5 hr.
+
+Researches for Loggings: 2 hr.
+
+
 
 
